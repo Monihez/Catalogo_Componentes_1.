@@ -4,6 +4,7 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -12,12 +13,14 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.example.catlogodecomponentesmaterial3connavegacin.data.componentList
 
+// IA generated: Pantalla de detalle que muestra la descripción y una demostración del componente seleccionado por su ID
 /**
  * Pantalla de detalle que muestra la descripción y una demostración del componente.
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ComponentDetailScreen(componentId: String?, onBack: () -> Unit) {
+    // IA generated: Búsqueda del componente en la lista de datos usando el ID recibido
     val component = componentList.find { it.id == componentId }
 
     Scaffold(
@@ -26,7 +29,8 @@ fun ComponentDetailScreen(componentId: String?, onBack: () -> Unit) {
                 title = { Text(component?.name ?: "Detalle") },
                 navigationIcon = {
                     IconButton(onClick = onBack) {
-                        Icon(Icons.Default.ArrowBack, contentDescription = "Regresar")
+                        // IA generated: Uso de Icons.AutoMirrored para mejor soporte de idiomas RTL
+                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Regresar")
                     }
                 }
             )
@@ -46,7 +50,8 @@ fun ComponentDetailScreen(componentId: String?, onBack: () -> Unit) {
 
             Spacer(modifier = Modifier.height(32.dp))
 
-            Divider()
+            // IA generated: Uso de HorizontalDivider (versión actualizada de Divider)
+            HorizontalDivider()
 
             Spacer(modifier = Modifier.height(32.dp))
 
@@ -54,7 +59,7 @@ fun ComponentDetailScreen(componentId: String?, onBack: () -> Unit) {
 
             Spacer(modifier = Modifier.height(16.dp))
 
-            // Selector de vista previa basado en el ID del componente
+            // IA generated: Selector de vista previa que carga el demo correspondiente al ID del componente
             when (componentId) {
                 "appbars" -> AppBarsDemo()
                 "badges" -> BadgesDemo()
@@ -70,6 +75,7 @@ fun ComponentDetailScreen(componentId: String?, onBack: () -> Unit) {
     }
 }
 
+// IA generated: Demo simple de App Bars (BottomAppBar)
 @Composable
 fun AppBarsDemo() {
     Column(horizontalAlignment = Alignment.CenterHorizontally) {
@@ -85,6 +91,7 @@ fun AppBarsDemo() {
     }
 }
 
+// IA generated: Demo simple de Badges usando BadgedBox
 @Composable
 fun BadgesDemo() {
     Row(verticalAlignment = Alignment.CenterVertically) {
@@ -98,6 +105,7 @@ fun BadgesDemo() {
     }
 }
 
+// IA generated: Demo de Bottom Sheet usando ModalBottomSheet y estado recordado
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun BottomSheetDemo() {
@@ -122,6 +130,7 @@ fun BottomSheetDemo() {
     }
 }
 
+// IA generated: Demo de diferentes tipos de botones (Button, Outlined, Icon, FAB)
 @Composable
 fun ButtonsDemo() {
     Column(horizontalAlignment = Alignment.CenterHorizontally) {
@@ -132,6 +141,7 @@ fun ButtonsDemo() {
     }
 }
 
+// IA generated: Demo simple de una Card de Material 3
 @Composable
 fun CardDemo() {
     Card(modifier = Modifier.size(width = 240.dp, height = 100.dp)) {
@@ -141,6 +151,7 @@ fun CardDemo() {
     }
 }
 
+// IA generated: Demo de Carousel usando LazyRow para desplazamiento horizontal
 @Composable
 fun CarouselDemo() {
     val items = listOf("Elemento 1", "Elemento 2", "Elemento 3", "Elemento 4", "Elemento 5")
@@ -155,6 +166,7 @@ fun CarouselDemo() {
     }
 }
 
+// IA generated: Demo de FilterChip con estado de selección
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ChipsDemo() {
@@ -169,6 +181,7 @@ fun ChipsDemo() {
     )
 }
 
+// IA generated: Demo de AlertDialog básico para mostrar mensajes críticos
 @Composable
 fun DialogDemo() {
     var showDialog by remember { mutableStateOf(false) }

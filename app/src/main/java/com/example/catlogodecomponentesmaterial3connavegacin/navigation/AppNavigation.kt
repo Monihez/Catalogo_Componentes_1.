@@ -9,6 +9,7 @@ import androidx.navigation.navArgument
 import com.example.catlogodecomponentesmaterial3connavegacin.screens.ComponentDetailScreen
 import com.example.catlogodecomponentesmaterial3connavegacin.screens.ComponentListScreen
 
+// IA generated: Configuración de la navegación usando NavHost y NavController para manejar dos pantallas principales
 /**
  * Configuración de la navegación de la aplicación.
  */
@@ -17,14 +18,14 @@ fun AppNavigation() {
     val navController = rememberNavController()
 
     NavHost(navController = navController, startDestination = "list") {
-        // Pantalla de la lista de componentes
+        // IA generated: Pantalla de la lista de componentes que permite navegar al detalle pasando el ID
         composable("list") {
             ComponentListScreen(onItemClick = { item ->
                 navController.navigate("detail/${item.id}")
             })
         }
         
-        // Pantalla de detalle del componente
+        // IA generated: Pantalla de detalle que recibe un parámetro 'componentId' de tipo String
         composable(
             route = "detail/{componentId}",
             arguments = listOf(navArgument("componentId") { type = NavType.StringType })

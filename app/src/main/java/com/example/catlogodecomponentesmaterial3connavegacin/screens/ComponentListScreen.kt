@@ -23,6 +23,7 @@ import com.example.catlogodecomponentesmaterial3connavegacin.model.ComponentItem
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ComponentListScreen(onItemClick: (ComponentItem) -> Unit) {
+    // IA generated: Estructura principal de la pantalla de lista con Scaffold, TopBar y BottomBar
     Scaffold(
         topBar = {
             TopAppBar(
@@ -60,6 +61,7 @@ fun ComponentListScreen(onItemClick: (ComponentItem) -> Unit) {
             }
         }
     ) { paddingValues ->
+        // IA generated: LazyColumn para mostrar eficientemente los 8 items del catálogo
         LazyColumn(
             modifier = Modifier
                 .fillMaxSize()
@@ -72,6 +74,7 @@ fun ComponentListScreen(onItemClick: (ComponentItem) -> Unit) {
     }
 }
 
+// IA generated: Composable para representar cada fila de la lista de forma sencilla y clara
 @Composable
 fun ComponentRow(item: ComponentItem, onClick: () -> Unit) {
     ListItem(

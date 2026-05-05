@@ -13,9 +13,11 @@ import com.example.catlogodecomponentesmaterial3connavegacin.ui.theme.CatálogoD
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        // IA generated: Habilita el diseño de borde a borde para una apariencia moderna
         enableEdgeToEdge()
         setContent {
             CatálogoDeComponentesMaterial3ConNavegaciónTheme {
+                // IA generated: Punto de entrada de la navegación de la aplicación
                 // Iniciamos el sistema de navegación
                 AppNavigation()
             }

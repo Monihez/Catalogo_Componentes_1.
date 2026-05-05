@@ -2,6 +2,7 @@ package com.example.catlogodecomponentesmaterial3connavegacin.data
 
 import com.example.catlogodecomponentesmaterial3connavegacin.model.ComponentItem
 
+// IA generated: Fuente de datos estática que contiene exactamente 8 items para el catálogo de Material 3
 /**
  * Fuente de datos con la lista de componentes de Material 3.
  */
